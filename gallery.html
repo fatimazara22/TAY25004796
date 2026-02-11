@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nutritional Website: Gallery Page</title>
+    style.css
+</head>
+
+<body>
+<div id="main">
+
+    <!-- Header -->
+    <div id="header">
+        <h1>Nutritional Website</h1>
+
+        <div id="social">
+            https://facebook.com
+                images/facebook.jpg
+            </a>
+
+            https://www.x.com
+                images/x.jpg
+            </a>
+
+            https://www.linkedin.com
+                images/linkedin.jpg
+            </a>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <div id="nav">
+        <ul>
+            <li>index.htmlHome</a></li>
+            <li>eatinghabits.htmlEating Habits</a></li>
+            <li>exercise.htmlExercise</a></li>
+            <li>gallery.htmlGallery</a></li>
+            <li>sleepinghabits.htmlSleeping Habits</a></li>
+            <li>contact.htmlContact Us</a></li>
+        </ul>
+    </div>
+
+    <!-- Content -->
+    <div id="content">
+        <div id="title">
+            <h2>Gallery</h2>
+        </div>
+
+        <div id="container">
+
+            <div id="image">
+                images/Bean2sleep.jpg
+            </div>
+
+            <div id="controls">
+                <button onclick="GoBack()">Back</button>
+                <button onclick="GoNext()">Next</button>
+            </div>
+
+            <script>
+                var num = 1;
+                var element = document.getElementById("img");
+
+                function GoBack() {
+                    num = (num > 1) ? num - 1 : 6;
+                    PlayAnimation();
+                }
+
+                function GoNext() {
+                    num = (num < 6) ? num + 1 : 1;
+                    PlayAnimation();
+                }
+
+                function PlayAnimation() {
+                    element.src = "images/" + num + ".jpg";
+                    element.classList.remove("play");
+                    void element.offsetWidth;
+                    element.classList.add("play");
+                }
+            </script>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer">
+        index.htmlHome</a> |
+        eatinghabits.htmlEating Habits</a> |
+        exercise.htmlExercise</a> |
+        gallery.htmlGallery</a> |
+        sleepinghabits.htmlSleeping Habits</a> |
+        contact.htmlContact Us</a>
+    </div>
+
+</div> <!-- CLOSE main -->
+
+</body>
+</html>
